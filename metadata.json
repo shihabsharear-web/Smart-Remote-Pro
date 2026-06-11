@@ -1,0 +1,6 @@
+{
+  "name": "Smart Remote Pro",
+  "description": "Premium Universal Smart TV & IR blaster remote control with Casting, AI features, security, and smart automation routines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
